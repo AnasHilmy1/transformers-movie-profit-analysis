@@ -1,6 +1,6 @@
 # The Profit Paradox: Movie Data Portfolio (SQL to Pandas Pipeline) 🎬🤖
 
-Proyek analisis data komprehensif untuk membedah anomali bisnis pada franchise film **Transformers** menggunakan integrasi database relasional dan manipulasi visual berbasis Python.
+Proyek analisis data komprehensif untuk membedah anomali bisnis pada franchise film **Transformers** menggunakan integrasi database relasional dan manipulasi visual berbasis Python
 
 ## 📌 Deskripsi Kasus & Latar Belakang
 Secara umum, industri kreatif mengasumsikan kualitas narasi (rating tinggi) berbanding lurus dengan kesuksesan komersial. Proyek ini membuktikan fenomena paradoks pasar: kelompok sekuel film Transformers secara konsisten mengumpulkan kritik tajam (rating di bawah rata-rata industri), namun berhasil meraup keuntungan finansial masif di kancah global.
