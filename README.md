@@ -17,5 +17,5 @@ Secara umum, industri kreatif mengasumsikan kualitas narasi (rating tinggi) berb
 
 ## 💡 Temuan Utama (Business Insights)
 1. **Peta Anomali Pasar (Kuadran Kiri-Atas):** Franchise Transformers (titik merah) secara konsisten berkumpul di bawah batas rata-rata rating global (6.09), namun menempati posisi puncak secara vertikal dalam capaian profitabilitas miliaran dolar.
-2. **Kompensasi Cerita dengan Skala CGI (Analisis Diameter Titik):** Ukuran diameter titik mencerminkan besaran *budget*. Studio membalikkan sentimen negatif pengamat cerita film dengan menggelontorkan modal fantastis pada efek visual (CGI) berkualitas tinggi demi memanjakan pasar penonton global (*popcorn movie market*).
+2. **Kompensasi Cerita dengan Skala CGI (Analisis Diameter Titik):** Ukuran diameter titik mencerminkan besaran *budget*. Studio membalikkan sentimen negatif pengamat cerita film dengan menggelontorkan modal fantastis pada efek visual (CGI) berkualitas tinggi demi memanjakan pasar penonton global (*popcorn movie market*)
 3. **Kesimpulan Strategis:** Proyek ini membuktikan kepada stakeholder bisnis bahwa kekuatan merek (*brand awareness*) global dan pemenuhan ekspektasi hiburan visual sanggup mematahkan dominasi penilaian kualitas subjektif kritikus film.
